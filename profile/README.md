@@ -26,6 +26,7 @@
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ### 📌 What I'm working on
@@ -35,7 +36,3 @@
 | **AbodeNestly** | Owner · solo project | Offline-first shared household app for pantry inventory, smart shopping lists and home maintenance on iOS, Android and web |
 | **Modernize** | Founder · with the KMSoft team | White-label booking platform for local service businesses, with bilingual storefronts, online payments and a full admin dashboard |
 | **WorkSmartHub** (WorkWise Solutions) | Mobile app engineer | React Native app that helps teams organize, simplify and speed up their work processes |
-
----
-
-<p align="center"><i>Thanks for stopping by — feel free to explore my repos or reach out! ✨</i></p>
