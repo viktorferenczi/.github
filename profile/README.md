@@ -12,8 +12,8 @@
 
 - 💼 I'm a **Software Engineer at HRMaster**
 - 🏡 **Owner** of **AbodeNestly**, solo project
-- 🚀 **Founder** of **Modernize**, built with the **[KMSoft](https://github.com/K-M-Soft)** team
-- 📱 **Mobile app engineer** on **WorkSmartHub** at **WorkWise Solutions**
+- 🚀 **Founder** of **Modernize**, built with the **[KMSoft](https://github.com/K-M-Soft)** team. <a href="https://modernize.hu">Modernize.hu</a>
+- 📱 **Mobile app engineer** on **WorkSmartHub** at **WorkWise Solutions** <a href="https://workwise-solutions.net">workwise-solutions.net</a>
 - 🌱 Always learning — currently exploring: Autonomous ai workflows, AI Dev fundamentals, Devops basics.
 
 ### 🧰 Tech stack
